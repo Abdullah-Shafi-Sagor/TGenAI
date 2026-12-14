@@ -56,6 +56,12 @@
       opacity: 0.5;
     }
   }
+  --animate-calendar-flip: calendarFlip 0.5s ease-in-out;
+  @keyframes calendarFlip {
+    0% { transform: rotateX(0deg); }
+    50% { transform: rotateX(-90deg); }
+    100% { transform: rotateX(0deg); }
+  }
 }
 
 /* Base styles */
@@ -118,3 +124,52 @@
       background-position: 200% 50%;
     }
   }
+  
+
+
+
+
+
+
+
+
+
+
+@keyframes pageFoldOut {
+  0% { transform: rotateX(0deg); }
+  100% { transform: rotateX(-90deg); }
+}
+@keyframes pageFoldIn {
+  0% { transform: rotateX(90deg); }
+  100% { transform: rotateX(0deg); }
+}
+.page-fold-out {
+  transform-origin: bottom center;
+  backface-visibility: hidden;
+  animation: pageFoldOut 0.24s cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+.page-fold-in {
+  transform-origin: bottom center;
+  backface-visibility: hidden;
+  animation: pageFoldIn 0.24s 0.24s cubic-bezier(0, 0, 0.6, 1) both;
+}
+
+
+@keyframes fullPageFoldOut {
+  0% { transform: rotateX(0deg); }
+  100% { transform: rotateX(-90deg); }
+}
+@keyframes fullPageFoldIn {
+  0% { transform: rotateX(90deg); }
+  100% { transform: rotateX(0deg); }
+}
+.full-page-fold-out {
+  transform-origin: bottom center;
+  backface-visibility: hidden;
+  animation: fullPageFoldOut 0.24s cubic-bezier(0.4, 0, 1, 1) forwards;
+}
+.full-page-fold-in {
+  transform-origin: top center;
+  backface-visibility: hidden;
+  animation: fullPageFoldIn 0.24s 0.24s cubic-bezier(0, 0, 0.6, 1) both;
+}
