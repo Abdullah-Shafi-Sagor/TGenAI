@@ -158,7 +158,7 @@ export default function AuthorsRegistration() {
                   <thead>
                     <tr className="bg-primary-900/60 border-b border-white/10">
                       <th className="p-3 font-semibold text-white text-xs sm:text-sm">Category</th>
-                      <th className="p-3 font-semibold text-secondary text-xs sm:text-sm">Early Bird (By Sep 1)</th>
+                      <th className="p-3 font-semibold text-secondary text-xs sm:text-sm">Early Bird (By March 31)</th>
                       <th className="p-3 font-semibold text-gray-300 text-xs sm:text-sm">Regular</th>
                     </tr>
                   </thead>
