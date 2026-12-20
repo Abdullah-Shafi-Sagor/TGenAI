@@ -80,7 +80,7 @@ export default function AuthorsRegistration() {
                       key={p.num}
                       className="flex items-start p-3 rounded-xl bg-white/5 border border-white/10 hover:border-primary-400/40 transition-colors"
                     >
-                      <span className="flex items-center justify-center font-bold rounded-lg w-6 h6 mr-2.5 shrink-0 text-xs bg-primary-600/20 text-primary-400">
+                      <span className="flex items-center justify-center font-bold rounded-lg w-6 h-6 mr-2.5 shrink-0 text-xs bg-primary-600/20 text-primary-400">
                         {p.num}
                       </span>
                       <div className="text-xs sm:text-sm">
@@ -100,7 +100,6 @@ export default function AuthorsRegistration() {
               </div>
             </div>
 
-            {/* Bottom-aligned block */}
             <div className="pt-4 mt-4 border-t border-white/10">
               <h3 className="font-display text-sm sm:text-base font-bold text-white mb-1.5">Paper Format</h3>
               <p className="text-xs sm:text-sm mb-3">
@@ -186,7 +185,6 @@ export default function AuthorsRegistration() {
               </div>
             </div>
 
-            {/* Bottom-aligned block */}
             <div className="pt-4 mt-4 border-t border-white/10">
               <h4 className="font-display text-[11px] font-bold uppercase tracking-wider text-primary-400 mb-1">
                 Questions & Suggestions?
@@ -311,7 +309,7 @@ export default function AuthorsRegistration() {
         </div>
 
         {/* =========================================================
-            PART 3: Sponsors & Partners (Compact Full Width Showcase)
+            PART 3: Supporting TGenAI 2027 — AIUB Only
         ========================================================= */}
         <div className="pt-6 border-t border-white/10">
           <div className="text-center mb-6">
@@ -319,92 +317,30 @@ export default function AuthorsRegistration() {
               Supporting TGenAI 2027
             </p>
             <h3 className="font-display text-2xl sm:text-3xl font-bold text-gradient">
-              Sponsors &amp; Partners
+              Organized &amp; Supported By
             </h3>
           </div>
 
-          <div className="space-y-4 sm:space-y-5">
-            {/* Platinum Sponsor */}
-            <div className="glass rounded-2xl p-5 sm:p-7 text-center relative overflow-hidden border border-amber-400/30 hover:border-amber-400/60 transition-all">
-              <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-amber-300 via-amber-500 to-amber-300" />
-              <p className="text-[11px] sm:text-xs font-bold text-amber-300 uppercase tracking-widest mb-3">
-                Platinum Sponsor
-              </p>
-              <div className="bg-white/95 rounded-xl px-6 sm:px-10 py-3.5 sm:py-4 shadow-lg inline-flex flex-col items-center">
-                <span className="font-display text-2xl sm:text-4xl font-extrabold tracking-tight text-[#0b3c87]">
-                  DHAKABANK
+          <div className="glass rounded-2xl p-6 sm:p-10 text-center relative overflow-hidden border border-primary-400/30 hover:border-primary-400/60 transition-all max-w-2xl mx-auto">
+            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary-400 via-secondary to-primary-400" />
+            <p className="text-[11px] sm:text-xs font-bold text-primary-300 uppercase tracking-widest mb-4">
+              Host &amp; Collaborating Institution
+            </p>
+
+            <div className="bg-white/95 rounded-2xl px-8 sm:px-12 py-5 sm:py-6 shadow-xl inline-flex flex-col sm:flex-row items-center gap-4 sm:gap-6">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/assets/aiub.png"
+                alt="AIUB Logo"
+                className="h-16 sm:h-20 w-auto object-contain shrink-0"
+              />
+              <div className="text-center sm:text-left">
+                <span className="font-display text-lg sm:text-2xl font-extrabold text-[#0b3c87] block leading-tight">
+                  American International University-Bangladesh
                 </span>
-                <span className="font-display text-sm sm:text-lg italic text-[#1d4ed8] -mt-0.5">
-                  Transforming Together
+                <span className="text-xs sm:text-sm font-semibold text-[#1d4ed8] tracking-wide block mt-1">
+                  AIUB · Dhaka, Bangladesh
                 </span>
-              </div>
-            </div>
-
-            {/* Gold + Innovation Partner */}
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
-              <div className="glass rounded-2xl p-5 sm:p-6 text-center flex flex-col items-center justify-center border border-yellow-500/25 hover:border-yellow-500/55 transition-all">
-                <p className="text-[11px] sm:text-xs font-bold text-yellow-400 uppercase tracking-widest mb-3">
-                  Gold Sponsor
-                </p>
-                <div className="bg-white/95 rounded-xl px-6 py-3.5 shadow-md flex flex-col items-center">
-                  <div className="flex items-center gap-2.5">
-                    <svg className="w-7 h-7 sm:w-8 sm:h-8 text-[#0066b3]" viewBox="0 0 64 64" fill="currentColor">
-                      <path d="M12 28 L26 32 L14 44 L30 38 L32 52 L36 38 L52 44 L38 32 L52 28 L36 28 L32 12 L28 28 Z" />
-                    </svg>
-                    <span className="font-display text-xl sm:text-2xl font-extrabold text-[#0066b3] tracking-wide">
-                      SUBARU
-                    </span>
-                  </div>
-                  <span className="text-[10px] font-bold text-[#0066b3] tracking-widest mt-0.5">
-                    BANGLADESH LTD.
-                  </span>
-                </div>
-              </div>
-
-              <div className="glass rounded-2xl p-5 sm:p-6 text-center flex flex-col items-center justify-center border border-emerald-500/25 hover:border-emerald-500/55 transition-all">
-                <p className="text-[11px] sm:text-xs font-bold text-emerald-400 uppercase tracking-widest mb-3">
-                  Innovation Partner
-                </p>
-                <div className="bg-white/95 rounded-xl px-6 py-3.5 shadow-md flex flex-col items-center">
-                  <div className="flex items-center gap-3">
-                    <div className="w-9 h-9 rounded-full bg-red-600 border-2 border-green-600 flex items-center justify-center text-white font-bold text-xs">
-                      BD
-                    </div>
-                    <div className="text-left">
-                      <span className="font-display text-xl sm:text-2xl font-extrabold text-[#15803d] block leading-none">
-                        ICT
-                      </span>
-                      <span className="text-xs font-bold text-[#15803d] tracking-wider block">
-                        DIVISION
-                      </span>
-                    </div>
-                  </div>
-                  <span className="text-[9px] font-semibold text-red-600 tracking-[0.18em] mt-1.5">
-                    FUTURE IS HERE
-                  </span>
-                </div>
-              </div>
-            </div>
-
-            {/* Media Partners */}
-            <div className="glass rounded-2xl p-5 sm:p-6 text-center border border-white/10">
-              <p className="text-[11px] sm:text-xs font-bold text-gray-300 uppercase tracking-widest mb-4">
-                Media Partners
-              </p>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 items-center justify-items-center">
-                <div className="bg-[#0f1d36] border border-white/15 rounded-xl px-6 py-3 shadow-md text-center w-full max-w-[220px]">
-                  <span className="font-serif text-white font-bold text-sm sm:text-base leading-tight block tracking-wide">
-                    THE<br />BUSINESS<br />STANDARD
-                  </span>
-                </div>
-                <div className="rounded-xl overflow-hidden shadow-md w-full max-w-[220px]">
-                  <div className="bg-[#d9381e] text-white font-bold text-lg sm:text-xl py-2 px-3 tracking-wider text-center">
-                    সময়ের আলো
-                  </div>
-                  <div className="bg-gray-900 text-gray-300 text-[10px] py-1.5 px-3 text-center font-semibold tracking-wider">
-                    MEDIA NETWORK
-                  </div>
-                </div>
               </div>
             </div>
           </div>
